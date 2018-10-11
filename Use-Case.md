@@ -12,4 +12,7 @@ UC -2 «Граф цитирование статей»
          выбранную публикацию со стороны других публикаций показаны красным
 3.	Пользователь в поле «Авторы статьи» отображаются авторы статей
 
- 
+![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/5.jpg)
+![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/1.jpg)
+![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/2.jpg)
+![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/3.jpg)
