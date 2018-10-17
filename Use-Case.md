@@ -31,7 +31,7 @@ UC -2 «Граф цитирования статей»
 5. Пользователь в поле «Авторы статьи» отображаются авторы статей 
 6. После указания тематики и названия статьи,пользователю будет доступна кнопка "Экспорт графа" для вывода графа из 
 текущей базы данных во внешний источник
-![](nosql2018-paper_analysis/1.jpg)
+![](https://github.com/moevm/nosql2018-paper_analysis/1.jpg)
 ![](https://github.com/Vivitoria/-1/1.jpg)
 ![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/2.jpg)
 ![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/3.jpg)
