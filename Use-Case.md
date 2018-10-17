@@ -32,6 +32,6 @@ UC -2 «Граф цитирования статей»
 6. После указания тематики и названия статьи,пользователю будет доступна кнопка "Экспорт графа" для вывода графа из 
 текущей базы данных во внешний источник
 ![](1/Снимок экрана 2018-10-18 в 0.42.26.png)
-![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/1.jpg)
+![](https://github.com/Vivitoria/-1/1.jpg)
 ![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/2.jpg)
 ![](https://github.com/AnanasicLETI/-Practice-LETI/blob/master/3.jpg)
